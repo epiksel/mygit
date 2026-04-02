@@ -244,5 +244,5 @@ else
 fi
 
 echo ""
-ok "Kurulum tamamlandı! Artık 'git-clone.sh' ile repo klonlayabilirsin."
+ok "Kurulum tamamlandı! Artık 'mygit-cli.sh' ile repo klonlayabilirsin."
 echo ""
